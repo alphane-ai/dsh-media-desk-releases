@@ -39,3 +39,7 @@ dsh plugin --profile desktop remove dsh-media-desk
 从 [Releases](https://github.com/alphane-ai/dsh-media-desk-releases/releases) 下载 `.tgz` 附件，不要使用自动生成的 Source code 归档。安装包包含可读的运行时 JavaScript 和上游 MIT 许可证，不含私有仓库 Git 历史。
 
 基于 [woniuniuniu/dsh-media-desk](https://github.com/woniuniuniu/dsh-media-desk) 扩展。遵循 [DSH 官方插件安装方式](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.md)。
+
+## 许可证
+
+**All Rights Reserved + No Claude Exclusion**（`LicenseRef-All-Rights-Reserved-No-Claude`）— 详见 [`LICENSE`](LICENSE)。保留所有权利，且排除 Anthropic, PBC、Claude、Claude Code 及相关爬虫与代理（第三方/上游文件仍受原协议约束）。
